@@ -11,6 +11,6 @@ The analysis include:
 Original dataset can be accessed here: 
 https://www.kaggle.com/code/okiasstephanie/house-price-prediction/data
 ## Project files
-house-price-prediction
-requirements.txt
-submission.csv
+- house-price-prediction.ipynb
+-requirements.txt
+- submission.csv
